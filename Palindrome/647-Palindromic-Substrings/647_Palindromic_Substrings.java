@@ -1,4 +1,4 @@
-class solution {
+class Solution {
     public int countSubstrings(String s) {
         int count = 0;
         for (int i = 0; i < s.length(); i++) {
@@ -19,7 +19,7 @@ class solution {
     }
 
     public static void main(String[] args) {
-        solution sol = new solution();
+        Solution sol = new Solution();
         System.out.println(sol.countSubstrings("abc"));
         System.out.println(sol.countSubstrings("aaa"));
     }
